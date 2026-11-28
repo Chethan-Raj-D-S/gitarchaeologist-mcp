@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/gitarchaeologist-mcp-logo-512.png" alt="GitArchaeologist-MCP Logo" width="160" />
+</p>
+
 # GitArchaeologist-MCP: 100% Offline Git Graph & AST Blast-Radius Intelligence
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
